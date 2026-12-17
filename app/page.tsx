@@ -47,12 +47,18 @@ export default function Home() {
           <div className="hero-actions"><a className="btn btn-dark" href="#publications">Explore research <span>↓</span></a><a className="text-link" href="mailto:desyealemu13@gmail.com">Contact me <Arrow /></a></div>
           <div className="hero-meta"><span>INJIBARA, ETHIOPIA</span><span className="meta-line" /><span>FOOD SCIENCE & TECHNOLOGY</span></div>
         </div>
-        <div className="hero-art" aria-label="Abstract botanical illustration representing food science research">
-          <div className="art-grid" /><div className="orbit orbit-one" /><div className="orbit orbit-two" />
-          <div className="art-core"><span className="core-small">FOOD</span><span className="core-big">SCIENCE</span><span className="core-small">RESEARCH · INNOVATION</span></div>
-          <div className="leaf leaf-a" /><div className="leaf leaf-b" /><div className="leaf leaf-c" />
-          <div className="art-caption"><span>01 / 06</span><span>RESEARCH AREAS</span></div>
-          <div className="art-stamp">F<br/>T</div>
+        <div className="hero-art portrait-stage" aria-label="Portrait placeholder for Desye Alemu Teferi; photograph will be added later">
+          <div className="art-grid" />
+          <div className="portrait-orbit portrait-orbit-one" />
+          <div className="portrait-orbit portrait-orbit-two" />
+          <div className="portrait-frame">
+            <div className="portrait-glow" />
+            <div className="portrait-silhouette" aria-hidden="true"><span className="silhouette-head" /><span className="silhouette-body" /></div>
+            <div className="portrait-initials">DA</div>
+            <div className="portrait-note"><span className="portrait-dot" /> PORTRAIT PHOTO WILL BE ADDED HERE</div>
+          </div>
+          <div className="portrait-caption"><span>DESYE ALEMU TEFERI</span><span>FOOD TECHNOLOGY · RESEARCH</span></div>
+          <div className="art-stamp">DA</div>
         </div>
         <div className="hero-bottom"><span>SCROLL TO DISCOVER</span><span>↓</span><span>01 — 04</span></div>
       </section>
