@@ -76,7 +76,7 @@ export default function Home() {
       <section className="section wrap publications" id="publications">
         <div className="section-label"><span>03</span> / SELECTED SCHOLARLY WORK</div>
         <div className="pub-heading"><div><h2>Research &<br/><em>publications.</em></h2><p>Peer-reviewed articles and a book chapter across food science, nutrition, processing and sustainable applications.</p></div><div className="pub-count"><strong>15</strong><span>PUBLICATIONS<br/>2024 — 2026</span></div></div>
-        <div className="pub-list">{publications.map((p,i)=><article className="pub-item" key={p.doi}><div className="pub-index">{String(i+1).padStart(2,"0")}</div><div className="pub-main"><div className="pub-meta"><span>{p.year}</span><span>{p.topic}</span></div><h3>{p.title}</h3><p>{p.journal}</p></div><a className="doi-link" href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer" aria-label={`Open DOI for ${p.title}`}>DOI <Arrow /></a></article>)}</div>
+        <div className="pub-list">{publications.map((p,i)=><a className="pub-item" key={p.doi} href={`https://doi.org/${p.doi}`} target="_blank" rel="noreferrer" aria-label={`Read publication: ${p.title}`}><div className="pub-index">{String(i+1).padStart(2,"0")}</div><div className="pub-main"><div className="pub-meta"><span>{p.year}</span><span>{p.topic}</span></div><h3>{p.title}</h3><p>{p.journal}</p></div><span className="doi-link" aria-hidden="true">READ PAPER <Arrow /></span></a>)}</div>
         <p className="pub-note">Publication details and DOI links are provided for direct access to the original scholarly records.</p>
       </section>
 
