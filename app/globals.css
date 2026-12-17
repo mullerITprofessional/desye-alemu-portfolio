@@ -264,3 +264,17 @@ a,button,.focus-card,.pub-item,.skill-list span{transition:color .22s ease,backg
 @media(prefers-reduced-motion:reduce){
   .pub-item,.pub-item *{transition:none!important}
 }
+
+
+/* Use one clean, consistent portrait without decorative rings or overlays. */
+.portrait-stage{background:transparent!important}
+.portrait-orbit,.art-grid,.art-stamp{display:none!important}
+.portrait-frame{
+  border:0!important;background:transparent!important;box-shadow:none!important;
+  overflow:hidden;border-radius:2px;
+}
+.portrait-frame:before,.portrait-frame:after{display:none!important}
+.portrait-photo{
+  display:block;width:100%;height:100%;object-fit:cover;
+  object-position:center 28%;
+}
