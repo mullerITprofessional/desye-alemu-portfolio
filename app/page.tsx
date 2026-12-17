@@ -88,6 +88,14 @@ export default function Home() {
 
       <section className="contact"><div className="wrap contact-inner"><div className="section-label light"><span>06</span> / GET IN TOUCH</div><h2>Let’s make room<br/>for <em>good ideas.</em></h2><p>For academic collaboration, research discussion, teaching and professional opportunities, feel free to get in touch.</p><a className="contact-email" href="mailto:desyealemu13@gmail.com">desyealemu13@gmail.com <Arrow /></a><div className="contact-details"><span>INJIBARA, ETHIOPIA</span><a href="tel:+251931626281">+251 931 626 281</a><a href="mailto:desyealemu13@gmail.com">EMAIL</a></div></div></section>
 
+      <nav className="mobile-bottom-nav" aria-label="Mobile section navigation">
+        <a href="#home"><span aria-hidden="true">⌂</span><small>Home</small></a>
+        <a href="#about"><span aria-hidden="true">◉</span><small>About</small></a>
+        <a href="#research"><span aria-hidden="true">✳</span><small>Research</small></a>
+        <a href="#publications"><span aria-hidden="true">▤</span><small>Papers</small></a>
+        <a href="#experience"><span aria-hidden="true">↗</span><small>Career</small></a>
+      </nav>
+
       <footer className="footer wrap"><a className="brand" href="#home"><span className="brand-mark">DA</span><span>DESYE ALEMU<span className="brand-dot">.</span></span></a><span>© {new Date().getFullYear()} DESYE ALEMU TEFERI</span><a href="#home">BACK TO TOP ↑</a></footer>
     </main>
   );
