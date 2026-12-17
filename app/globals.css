@@ -303,3 +303,17 @@ a,button,.focus-card,.pub-item,.skill-list span{transition:color .22s ease,backg
 @media(max-width:480px){
   .portrait-frame{width:min(78%,260px)!important;height:auto!important}
 }
+
+
+/* Remove the rectangular plate behind the circular portrait */
+.portrait-stage{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+.portrait-frame{
+  border:0!important;
+  box-shadow:none!important;
+}
