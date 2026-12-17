@@ -63,7 +63,7 @@ export default function Home() {
         <div className="hero-bottom"><span>SCROLL TO DISCOVER</span><span>↓</span><span>01 — 04</span></div>
       </section>
 
-      <section className="ticker"><div className="ticker-track"><span>FOOD TECHNOLOGY</span><b>✳</b><span>POST-HARVEST SCIENCE</span><b>✳</b><span>NUTRITION</span><b>✳</b><span>RESEARCH & INNOVATION</span><b>✳</b><span>FOOD QUALITY</span><b>✳</b><span>FOOD TECHNOLOGY</span></div></section>
+      <section className="ticker" aria-label="Research themes"><div className="ticker-track"><div className="ticker-group"><span>FOOD TECHNOLOGY</span><b>✳</b><span>POST-HARVEST SCIENCE</span><b>✳</b><span>NUTRITION</span><b>✳</b><span>RESEARCH & INNOVATION</span><b>✳</b><span>FOOD QUALITY</span><b>✳</b></div><div className="ticker-group" aria-hidden="true"><span>FOOD TECHNOLOGY</span><b>✳</b><span>POST-HARVEST SCIENCE</span><b>✳</b><span>NUTRITION</span><b>✳</b><span>RESEARCH & INNOVATION</span><b>✳</b><span>FOOD QUALITY</span><b>✳</b></div></div></section>
 
       <section className="section wrap about" id="about">
         <div className="section-label"><span>01</span> / ABOUT</div>
