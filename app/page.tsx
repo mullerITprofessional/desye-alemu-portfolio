@@ -33,7 +33,7 @@ export default function Home() {
   return (
     <main>
       <nav className="nav wrap">
-        <a className="brand" href="#home"><span className="brand-mark">DA</span><span>DESYE ALEM U<span className="brand-dot">.</span></span></a>
+        <a className="brand" href="#home"><span className="brand-mark">DA</span><span>DESYE ALEMU<span className="brand-dot">.</span></span></a>
         <div className="nav-links"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a></div>
         <a className="nav-contact" href="mailto:desyealemu13@gmail.com">Get in touch <Arrow /></a>
       </nav>
@@ -82,7 +82,7 @@ export default function Home() {
 
       <section className="contact"><div className="wrap contact-inner"><div className="section-label light"><span>06</span> / GET IN TOUCH</div><h2>Let’s make room<br/>for <em>good ideas.</em></h2><p>For academic collaboration, research discussion, teaching and professional opportunities, feel free to get in touch.</p><a className="contact-email" href="mailto:desyealemu13@gmail.com">desyealemu13@gmail.com <Arrow /></a><div className="contact-details"><span>INJIBARA, ETHIOPIA</span><a href="tel:+251931626281">+251 931 626 281</a><a href="mailto:desyealemu13@gmail.com">EMAIL</a></div></div></section>
 
-      <footer className="footer wrap"><a className="brand" href="#home"><span className="brand-mark">DA</span><span>DESYE ALEM U<span className="brand-dot">.</span></span></a><span>© {new Date().getFullYear()} DESYE ALEMU TEFERI</span><a href="#home">BACK TO TOP ↑</a></footer>
+      <footer className="footer wrap"><a className="brand" href="#home"><span className="brand-mark">DA</span><span>DESYE ALEMU<span className="brand-dot">.</span></span></a><span>© {new Date().getFullYear()} DESYE ALEMU TEFERI</span><a href="#home">BACK TO TOP ↑</a></footer>
     </main>
   );
 }
