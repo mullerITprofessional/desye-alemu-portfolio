@@ -50,3 +50,26 @@
  .portrait-orbit-one,.portrait-orbit-two,.portrait-glow,.portrait-dot{animation:none!important}
  html{scroll-behavior:auto}
 }
+
+/* Readability pass: increase body, metadata and navigation typography */
+body{font-size:16px}
+.brand{font-size:13px}.brand-mark{font-size:14px}
+.nav-links{font-size:14px}.nav-contact{font-size:14px}
+.eyebrow,.section-label,.hero-meta,.hero-bottom,.pub-meta,.pub-index,.doi-link,.timeline-date,.contact-details,.footer,.skill-list b{font-size:11px}
+.hero-lead{font-size:22px}.hero-desc{font-size:16px;line-height:1.8}
+.btn,.text-link{font-size:14px}.ticker-track{font-size:12px}
+.large-copy{font-size:24px}.about-text p:not(.large-copy){font-size:16px;line-height:1.85}
+.stats span{font-size:11px}.focus-card h3{font-size:23px}.focus-card p{font-size:15px;line-height:1.8}
+.pub-heading p{font-size:15px}.pub-meta{font-size:11px}.pub-main h3{font-size:18px;line-height:1.55}.pub-main p{font-size:14px}.pub-note{font-size:13px}
+.timeline p:not(.institution),.timeline li{font-size:15px;line-height:1.85}.institution{font-size:14px}.education-grid p{font-size:14px}
+.skill-list span{font-size:14px;line-height:1.65}.training-grid p{font-size:14px;line-height:1.75}.training-grid b{font-size:11px}
+.research-heading p,.exp-intro,.contact-inner>p{font-size:15px;line-height:1.85}
+.contact-details,.footer{font-size:11px}
+@media(max-width:800px){.nav-links a{font-size:13px}.hero-lead{font-size:21px}.hero-desc{font-size:16px}.pub-main h3{font-size:17px}.skill-list span{font-size:15px}}
+@media(max-width:480px){
+ .eyebrow,.section-label,.hero-meta,.hero-bottom,.pub-meta,.pub-index,.doi-link,.timeline-date,.contact-details,.footer{font-size:10px}
+ .hero-lead{font-size:20px}.hero-desc{font-size:15px}.about-text p:not(.large-copy){font-size:15px}
+ .pub-main h3{font-size:16px}.pub-main p{font-size:14px}
+ .focus-card p,.timeline p:not(.institution),.timeline li,.training-grid p,.skill-list span{font-size:14px}
+ .nav-links a{font-size:12px}
+}
