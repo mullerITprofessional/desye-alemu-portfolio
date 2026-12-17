@@ -221,3 +221,46 @@ a,button,.focus-card,.pub-item,.skill-list span{transition:color .22s ease,backg
   .ticker-track,.ticker-group b,.brand-mark{animation:none!important}
   .ticker-track{transform:none}
 }
+
+
+/* Publication list: bold emerald titles, responsive hover/focus motion, full-row links */
+.pub-list{perspective:1000px}
+.pub-item{
+  position:relative;display:grid;align-items:center;
+  border:1px solid transparent;border-bottom:1px solid var(--line);
+  border-radius:8px;color:inherit;cursor:pointer;
+  transition:transform .28s cubic-bezier(.2,.8,.2,1),background .28s ease,border-color .28s ease,box-shadow .28s ease,padding .28s ease;
+}
+.pub-item .pub-main h3{
+  color:#315b40;font-weight:700;letter-spacing:-.025em;
+  transition:color .25s ease,text-shadow .25s ease,transform .25s ease;
+}
+.pub-item .pub-index{transition:color .25s ease,transform .25s ease}
+.pub-item .doi-link{
+  display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+  padding:9px 10px;border:1px solid #a9b99b;border-radius:3px;
+  color:#34583c;background:#edf1e6;
+  transition:background .25s ease,color .25s ease,border-color .25s ease,transform .25s ease,box-shadow .25s ease;
+}
+.pub-item:hover,.pub-item:focus-visible{
+  z-index:2;transform:translateY(-4px) scale(1.006);
+  background:linear-gradient(105deg,#e9efdf,#f4f4eb 72%);
+  border-color:#c4d3b7;box-shadow:0 12px 30px #294a3a16,0 0 24px #a7c66c20;
+  padding-inline:16px;outline:none;
+}
+.pub-item:hover .pub-main h3,.pub-item:focus-visible .pub-main h3{
+  color:#64813e;text-shadow:0 0 18px #9fbd6b40;transform:translateX(3px);
+}
+.pub-item:hover .pub-index,.pub-item:focus-visible .pub-index{color:#5f813e;transform:scale(1.12)}
+.pub-item:hover .doi-link,.pub-item:focus-visible .doi-link{
+  color:#f8f8ef;background:#34583c;border-color:#34583c;
+  transform:translateY(-2px);box-shadow:0 6px 16px #294a3a25;
+}
+.pub-item:active{transform:translateY(-1px) scale(.998)}
+.pub-item:focus-visible{outline:3px solid #a8c879;outline-offset:3px}
+@media(hover:none){
+  .pub-item:active{background:#e7eddd;box-shadow:0 6px 18px #294a3a18}
+}
+@media(prefers-reduced-motion:reduce){
+  .pub-item,.pub-item *{transition:none!important}
+}
